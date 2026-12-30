@@ -23,7 +23,7 @@
           "parameters": [
             {
               "name": "apikey",
-              "value": "0R10NdrAfl2sc3IozIarMSCG"
+              "value": "={{ $env.EVOLUTION_API_KEY }}"
             }
           ]
         },
@@ -134,55 +134,7 @@
       "name": "Sticky Note2"
     }
   ],
-  "pinData": {
-    "When Executed by Another Workflow": [
-      {
-        "json": {
-          "headers": {
-            "accept": "application/json, text/plain, */*",
-            "content-type": "application/json",
-            "user-agent": "axios/1.12.2",
-            "content-length": "632",
-            "accept-encoding": "gzip, compress, deflate, br",
-            "host": "n8n:5678",
-            "connection": "keep-alive"
-          },
-          "params": {},
-          "query": {},
-          "body": {
-            "event": "messages.upsert",
-            "instance": "n8n",
-            "data": {
-              "key": {
-                "remoteJid": "556992717580@s.whatsapp.net",
-                "remoteJidAlt": "173654117757159@lid",
-                "fromMe": true,
-                "id": "3EB022E34CEFEA91AB5746",
-                "participant": "",
-                "addressingMode": "pn"
-              },
-              "pushName": "felipe",
-              "status": "SERVER_ACK",
-              "message": {
-                "conversation": "teste"
-              },
-              "messageType": "conversation",
-              "messageTimestamp": 1762897178,
-              "instanceId": "ae4504df-24d5-4dbb-954d-a015b4eae863",
-              "source": "web"
-            },
-            "destination": "http://n8n:5678/webhook/wpp",
-            "date_time": "2025-11-11T18:39:38.427Z",
-            "sender": "556992717580@s.whatsapp.net",
-            "server_url": "http://localhost:8080",
-            "apikey": "DF11316FD4D8-4897-9BE7-147F61744DAF"
-          },
-          "webhookUrl": "http://localhost:5678/webhook/wpp",
-          "executionMode": "production"
-        }
-      }
-    ]
-  },
+  "pinData": {},
   "connections": {
     "When Executed by Another Workflow": {
       "main": [
